@@ -1,0 +1,41 @@
+{
+  "page_type": "faq",
+  "product": "GlowBoost Vitamin C Serum",
+  "items": [
+    {
+      "category": "Informational",
+      "question": "What is GlowBoost Vitamin C Serum?",
+      "answer_source": "GlowBoost Vitamin C Serum"
+    },
+    {
+      "category": "Informational",
+      "question": "What are the key ingredients?",
+      "answer_source": "GlowBoost Vitamin C Serum"
+    },
+    {
+      "category": "Usage",
+      "question": "How should this product be applied?",
+      "answer_source": "GlowBoost Vitamin C Serum"
+    },
+    {
+      "category": "Usage",
+      "question": "When should it be used?",
+      "answer_source": "GlowBoost Vitamin C Serum"
+    },
+    {
+      "category": "Safety",
+      "question": "Are there any side effects?",
+      "answer_source": "GlowBoost Vitamin C Serum"
+    },
+    {
+      "category": "Purchase",
+      "question": "What is the price of this product?",
+      "answer_source": "GlowBoost Vitamin C Serum"
+    },
+    {
+      "category": "Comparison",
+      "question": "How does this compare to other serums?",
+      "answer_source": "GlowBoost Vitamin C Serum"
+    }
+  ]
+}

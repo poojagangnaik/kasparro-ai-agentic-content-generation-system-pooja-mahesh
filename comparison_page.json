@@ -1,0 +1,31 @@
+{
+  "page_type": "comparison_page",
+  "comparison": {
+    "product_a": "GlowBoost Vitamin C Serum",
+    "product_b": "RadiantFix Serum",
+    "comparison": {
+      "ingredients": {
+        "GlowBoost Vitamin C Serum": [
+          "Vitamin C",
+          "Hyaluronic Acid"
+        ],
+        "RadiantFix Serum": [
+          "Niacinamide"
+        ]
+      },
+      "benefits": {
+        "GlowBoost Vitamin C Serum": [
+          "Brightening",
+          "Fades dark spots"
+        ],
+        "RadiantFix Serum": [
+          "Oil control"
+        ]
+      },
+      "price": {
+        "GlowBoost Vitamin C Serum": 699,
+        "RadiantFix Serum": 599
+      }
+    }
+  }
+}
